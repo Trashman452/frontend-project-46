@@ -1,0 +1,36 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "[![hexlet-check](https://github.com/Trashman452/frontend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Trashman452/frontend-project-46/actions)",
+  "homepage": "https://github.com/Trashman452/frontend-project-46#readme",
+  "bugs": {
+    "url": "https://github.com/Trashman452/frontend-project-46/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Trashman452/frontend-project-46.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "npx vitest run",
+    "lint": "npx eslint ."
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "lodash": "^4.18.1"
+  },
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "vitest": "^5.1.2"
+  }
+}
